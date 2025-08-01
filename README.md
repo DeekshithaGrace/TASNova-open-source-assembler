@@ -98,7 +98,7 @@ The following modules form a minimal but complete processor environment to test 
 
   ## 👤 Author
 
-**Nakka Jayavardhan**  
-[LinkedIn](https://linkedin.com/in/nakkajayavardhan) 
+**Pemmadi DeekshithaGrace**  
+[LinkedIn](https://www.linkedin.com/in/deekshitha-grace-pemmadi-a930572b8) 
 
 ---
